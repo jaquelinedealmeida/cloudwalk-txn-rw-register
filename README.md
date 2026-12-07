@@ -26,9 +26,17 @@ python main.py ou python.exe main.py
 ```
 
 Execute o código abaixo, enviando a msg:
-´´´
+```
 echo '{"src":"c1","dest":"n1","body":{"type":"init","msg_id":1,"node_id":"n1","node_ids":["n1"]}}' | python.exe main.py
-´´´
+```
+
+Teste da aplicação no terminal
+<img width="617" height="97" alt="image" src="https://github.com/user-attachments/assets/76b467ef-fab3-4eab-bd4a-5d3119a56c09" />
+
+Testes unitários
+<img width="794" height="278" alt="image" src="https://github.com/user-attachments/assets/bf638b01-b9f4-41ec-aa55-b55825ec676f" />
+
+
 
 O programa lê mensagens JSON linha a linha pelo stdin e escreve respostas JSON pelo stdout. Para encerrar, use `Ctrl+Z` e Enter no PowerShell, ou `Ctrl+C`.
 
